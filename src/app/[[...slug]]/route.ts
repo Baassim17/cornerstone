@@ -7,30 +7,30 @@ const MIRROR_ROOT = path.join(process.cwd(), "mirrored-site");
 const PRIMARY_HOST = "www.xrysitomi.gr";
 const MIRROR_PREFIX = "__mirror";
 const BRAND_NAME = "Cornerstone Developments";
-const HERO_IMAGE_PATH = "/images/cornerstone-generated-hero.png";
-const LOGO_IMAGE_PATH = "/images/cornerstone-logo-display.png";
-const SCROLLED_LOGO_IMAGE_PATH = "/images/Logo Black.png";
+const HERO_IMAGE_PATH = "/images/cornerstone-generated-hero.webp";
+const LOGO_IMAGE_PATH = "/images/cornerstone-logo-display.webp";
+const SCROLLED_LOGO_IMAGE_PATH = "/images/Logo Black.webp";
 const FACEBOOK_URL = "https://www.facebook.com/people/Xenora-Solutions/61586246383375/";
 const INSTAGRAM_URL = "https://www.instagram.com/xenorasolutions.in/";
 const LINKEDIN_URL = "https://www.linkedin.com/company/xenora-solutions/posts/?feedView=all";
 const IMAGE_REPLACEMENTS: Array<[string, string, number, number]> = [
-  ["xrysi-tomi-team-13", "/images/cornerstone-generated-planning.png", 1536, 1024],
-  ["home-xrysi-tomi-architects-2-1", "/images/cornerstone-generated-development.png", 1693, 929],
-  ["home-xrysi-tomi-2", "/images/cornerstone-generated-facade-detail.png", 1024, 1536],
-  ["home-process", "/images/cornerstone-generated-site-supervision.png", 1672, 941],
-  ["d-1", "/images/cornerstone-generated-interior-fitout.png", 1536, 1024],
-  ["home-xrysi-tomi-7", "/images/cornerstone-generated-handover.png", 1536, 1024],
-  ["home-team", "/images/cornerstone-generated-team.png", 1536, 1024],
-  ["byron-college-exterior-xrysi-tomi-architects-1", "/images/cornerstone-project-academy-campus.png", 1536, 1024],
-  ["skiathos-outdoor-xrysi-tomi-architects-1", "/images/cornerstone-project-azure-ridge-villas.png", 1672, 941],
-  ["office-industrial-xrysi-tomi-architects-1", "/images/cornerstone-project-meridian-works.png", 1838, 856],
-  ["psychiko-facade-xrysi-tomiarchitects-1", "/images/cornerstone-project-northline-triplex.png", 1536, 1024],
-  ["arachova-lodge-facade-xrysi-tomi-architects-1", "/images/cornerstone-project-alpine-crest-lodge.png", 1535, 1024],
-  ["BIG-SEE-AWARDS_1", "/images/cornerstone-generated-site-supervision.png", 1672, 941],
-  ["EK-APRIL-26_1", "/images/cornerstone-generated-team.png", 1536, 1024],
-  ["ktirio-jan-2026", "/images/cornerstone-generated-planning.png", 1536, 1024],
-  ["interiors-awards-2025-1", "/images/cornerstone-generated-handover.png", 1536, 1024],
-  ["ek-july-2024-1", "/images/cornerstone-generated-facade-detail.png", 1024, 1536],
+  ["xrysi-tomi-team-13", "/images/cornerstone-generated-planning.webp", 1536, 1024],
+  ["home-xrysi-tomi-architects-2-1", "/images/cornerstone-generated-development.webp", 1693, 929],
+  ["home-xrysi-tomi-2", "/images/cornerstone-generated-facade-detail.webp", 1024, 1536],
+  ["home-process", "/images/cornerstone-generated-site-supervision.webp", 1672, 941],
+  ["d-1", "/images/cornerstone-generated-interior-fitout.webp", 1536, 1024],
+  ["home-xrysi-tomi-7", "/images/cornerstone-generated-handover.webp", 1536, 1024],
+  ["home-team", "/images/cornerstone-generated-team.webp", 1536, 1024],
+  ["byron-college-exterior-xrysi-tomi-architects-1", "/images/cornerstone-project-academy-campus.webp", 1536, 1024],
+  ["skiathos-outdoor-xrysi-tomi-architects-1", "/images/cornerstone-project-azure-ridge-villas.webp", 1672, 941],
+  ["office-industrial-xrysi-tomi-architects-1", "/images/cornerstone-project-meridian-works.webp", 1838, 856],
+  ["psychiko-facade-xrysi-tomiarchitects-1", "/images/cornerstone-project-northline-triplex.webp", 1536, 1024],
+  ["arachova-lodge-facade-xrysi-tomi-architects-1", "/images/cornerstone-project-alpine-crest-lodge.webp", 1535, 1024],
+  ["BIG-SEE-AWARDS_1", "/images/cornerstone-generated-site-supervision.webp", 1672, 941],
+  ["EK-APRIL-26_1", "/images/cornerstone-generated-team.webp", 1536, 1024],
+  ["ktirio-jan-2026", "/images/cornerstone-generated-planning.webp", 1536, 1024],
+  ["interiors-awards-2025-1", "/images/cornerstone-generated-handover.webp", 1536, 1024],
+  ["ek-july-2024-1", "/images/cornerstone-generated-facade-detail.webp", 1024, 1536],
 ];
 
 type ProjectAsset = {
@@ -47,8 +47,8 @@ type ProjectAsset = {
 
 const PROJECT_ASSETS: Record<string, ProjectAsset> = {
   academy: {
-    imagePath: "/images/cornerstone-project-academy-campus.png",
-    processPath: "/images/cornerstone-project-academy-campus-process.png",
+    imagePath: "/images/cornerstone-project-academy-campus.webp",
+    processPath: "/images/cornerstone-project-academy-campus-process.webp",
     width: 1536,
     height: 1024,
     processWidth: 1536,
@@ -58,8 +58,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["byron-college-school-complex", "i-m-panagiotopoulos-high-school"],
   },
   villas: {
-    imagePath: "/images/cornerstone-project-azure-ridge-villas.png",
-    processPath: "/images/cornerstone-project-azure-ridge-villas-process.png",
+    imagePath: "/images/cornerstone-project-azure-ridge-villas.webp",
+    processPath: "/images/cornerstone-project-azure-ridge-villas-process.webp",
     width: 1672,
     height: 941,
     processWidth: 1672,
@@ -69,8 +69,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["private-villas-in-skiathos", "two-unit-building"],
   },
   works: {
-    imagePath: "/images/cornerstone-project-meridian-works.png",
-    processPath: "/images/cornerstone-project-meridian-works-process.png",
+    imagePath: "/images/cornerstone-project-meridian-works.webp",
+    processPath: "/images/cornerstone-project-meridian-works-process.webp",
     width: 1838,
     height: 856,
     processWidth: 1536,
@@ -80,8 +80,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["industrial-office-commercial-space", "ald-automotive-headquarters", "kariera-gr-athens-offices", "tech4u"],
   },
   triplex: {
-    imagePath: "/images/cornerstone-project-northline-triplex.png",
-    processPath: "/images/cornerstone-project-northline-triplex-process.png",
+    imagePath: "/images/cornerstone-project-northline-triplex.webp",
+    processPath: "/images/cornerstone-project-northline-triplex-process.webp",
     width: 1536,
     height: 1024,
     processWidth: 1536,
@@ -91,8 +91,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["triplex-residence"],
   },
   lodge: {
-    imagePath: "/images/cornerstone-project-alpine-crest-lodge.png",
-    processPath: "/images/cornerstone-project-alpine-crest-lodge-process.png",
+    imagePath: "/images/cornerstone-project-alpine-crest-lodge.webp",
+    processPath: "/images/cornerstone-project-alpine-crest-lodge-process.webp",
     width: 1535,
     height: 1024,
     processWidth: 1536,
@@ -102,8 +102,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["private-lodge"],
   },
   learning: {
-    imagePath: "/images/cornerstone-project-horizon-learning-wing.png",
-    processPath: "/images/cornerstone-project-horizon-learning-wing-process.png",
+    imagePath: "/images/cornerstone-project-horizon-learning-wing.webp",
+    processPath: "/images/cornerstone-project-horizon-learning-wing-process.webp",
     width: 1536,
     height: 1024,
     processWidth: 1536,
@@ -113,8 +113,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["i-m-panagiotopoulos-junior-high-school"],
   },
   courtyard: {
-    imagePath: "/images/cornerstone-project-courtyard-residences.png",
-    processPath: "/images/cornerstone-project-courtyard-residences-process.png",
+    imagePath: "/images/cornerstone-project-courtyard-residences.webp",
+    processPath: "/images/cornerstone-project-courtyard-residences-process.webp",
     width: 1672,
     height: 941,
     processWidth: 1535,
@@ -124,8 +124,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["residential-building"],
   },
   nautilus: {
-    imagePath: "/images/cornerstone-project-nautilus-house.png",
-    processPath: "/images/cornerstone-project-nautilus-house-process.png",
+    imagePath: "/images/cornerstone-project-nautilus-house.webp",
+    processPath: "/images/cornerstone-project-nautilus-house-process.webp",
     width: 1597,
     height: 985,
     processWidth: 1535,
@@ -135,8 +135,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["dnv-maritime"],
   },
   elmstone: {
-    imagePath: "/images/cornerstone-project-elmstone-house.png",
-    processPath: "/images/cornerstone-project-elmstone-house-process.png",
+    imagePath: "/images/cornerstone-project-elmstone-house.webp",
+    processPath: "/images/cornerstone-project-elmstone-house-process.webp",
     width: 1536,
     height: 1024,
     processWidth: 1536,
@@ -146,8 +146,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["private-residence"],
   },
   hearth: {
-    imagePath: "/images/cornerstone-project-hearth-table.png",
-    processPath: "/images/cornerstone-project-hearth-table-process.png",
+    imagePath: "/images/cornerstone-project-hearth-table.webp",
+    processPath: "/images/cornerstone-project-hearth-table-process.webp",
     width: 1536,
     height: 1024,
     processWidth: 1536,
@@ -157,8 +157,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["mam-to-mam", "kafkas-store", "liceaway", "martakis-tsekouras-quality-meats"],
   },
   parkview: {
-    imagePath: "/images/cornerstone-project-parkview-renewal.png",
-    processPath: "/images/cornerstone-project-parkview-renewal-process.png",
+    imagePath: "/images/cornerstone-project-parkview-renewal.webp",
+    processPath: "/images/cornerstone-project-parkview-renewal-process.webp",
     width: 1536,
     height: 1024,
     processWidth: 1536,
@@ -168,8 +168,8 @@ const PROJECT_ASSETS: Record<string, ProjectAsset> = {
     slugs: ["apartment-renovation"],
   },
   atlas: {
-    imagePath: "/images/cornerstone-project-atlas-legal.png",
-    processPath: "/images/cornerstone-project-atlas-legal-process.png",
+    imagePath: "/images/cornerstone-project-atlas-legal.webp",
+    processPath: "/images/cornerstone-project-atlas-legal-process.webp",
     width: 1701,
     height: 925,
     processWidth: 1536,
@@ -206,20 +206,55 @@ const PROJECT_TITLE_REPLACEMENTS: Array<[string, string]> = [
 ];
 
 const PERSPECTIVE_IMAGE_REPLACEMENTS: Array<[string, string, number, number]> = [
-  ["home-xrysi-tomi-architects-2-1", "/images/cornerstone-perspective-cost-certainty.png", 1536, 1024],
-  ["BIG-SEE-AWARDS_1", "/images/cornerstone-perspective-cost-certainty.png", 1536, 1024],
-  ["EK-APRIL-26_1", "/images/cornerstone-perspective-buildability.png", 1536, 1024],
-  ["ktirio-jan-2026", "/images/cornerstone-perspective-site-reading.png", 1535, 1024],
-  ["interiors-awards-2025-1", "/images/cornerstone-perspective-interior-package.png", 1619, 972],
-  ["ek-july-2024-1", "/images/cornerstone-perspective-material-samples.png", 1564, 1006],
-  ["ek-july-202-248-1", "/images/cornerstone-perspective-coordination.png", 1536, 1024],
-  ["green-2025-1", "/images/cornerstone-perspective-concept-detail.png", 1619, 972],
-  ["interiors-awards-2024-1-1", "/images/cornerstone-perspective-handover.png", 1536, 1024],
-  ["ktirio-03-1", "/images/cornerstone-perspective-retrofit-character.png", 1536, 1024],
-  ["june-2023-1", "/images/cornerstone-perspective-site-supervision.png", 1536, 1024],
-  ["interview-june-2023-4", "/images/cornerstone-perspective-documentation.png", 1536, 1024],
-  ["interiors-awards-2024-1", "/images/cornerstone-perspective-site-constraints.png", 1536, 1024],
+  ["home-xrysi-tomi-architects-2-1", "/images/cornerstone-perspective-cost-certainty.webp", 1536, 1024],
+  ["BIG-SEE-AWARDS_1", "/images/cornerstone-perspective-cost-certainty.webp", 1536, 1024],
+  ["EK-APRIL-26_1", "/images/cornerstone-perspective-buildability.webp", 1536, 1024],
+  ["ktirio-jan-2026", "/images/cornerstone-perspective-site-reading.webp", 1535, 1024],
+  ["interiors-awards-2025-1", "/images/cornerstone-perspective-interior-package.webp", 1619, 972],
+  ["ek-july-2024-1", "/images/cornerstone-perspective-material-samples.webp", 1564, 1006],
+  ["ek-july-202-248-1", "/images/cornerstone-perspective-coordination.webp", 1536, 1024],
+  ["green-2025-1", "/images/cornerstone-perspective-concept-detail.webp", 1619, 972],
+  ["interiors-awards-2024-1-1", "/images/cornerstone-perspective-handover.webp", 1536, 1024],
+  ["ktirio-03-1", "/images/cornerstone-perspective-retrofit-character.webp", 1536, 1024],
+  ["june-2023-1", "/images/cornerstone-perspective-site-supervision.webp", 1536, 1024],
+  ["interview-june-2023-4", "/images/cornerstone-perspective-documentation.webp", 1536, 1024],
+  ["interiors-awards-2024-1", "/images/cornerstone-perspective-site-constraints.webp", 1536, 1024],
 ];
+
+const ARTICLE_DETAIL_IMAGE_REPLACEMENTS: Record<string, Array<[string, string, number, number]>> = {
+  "/awards/interiors-awards-2025-gold-copy": [
+    ["BIG-SEE-AWARDS_1", "/images/cornerstone-article-award-campus-model.webp", 941, 1672],
+    ["BYRON_1820WIDE-ΦΩΤΟ-ΜΕ-ΤΕΧΤ-ΔΕΞΙΑ", "/images/cornerstone-article-construction-exterior.webp", 1536, 1024],
+    ["interiors-awards-2025-1", "/images/cornerstone-article-interior-standards.webp", 864, 1821],
+    ["green-2025-1", "/images/cornerstone-article-facade-detail.webp", 1536, 1024],
+    ["interiors-awards-2024-1-1", "/images/cornerstone-article-finished-interior.webp", 1619, 971],
+  ],
+  "/news/featured-in-ek-magazine-apr2026-the-workplace-issue": [
+    ["EK-APRIL-26_1", "/images/cornerstone-article-workplace-fitout.webp", 1536, 1024],
+    ["1", "/images/cornerstone-article-workplace-fitout.webp", 1536, 1024],
+    ["2", "/images/cornerstone-article-workplace-coordination.webp", 1536, 1024],
+    ["ktirio-jan-2026", "/images/cornerstone-article-site-reading.webp", 1536, 1024],
+    ["ek-july-2024-1", "/images/cornerstone-article-material-decisions.webp", 1536, 1024],
+    ["ek-july-202-248-1", "/images/cornerstone-perspective-coordination.webp", 1536, 1024],
+  ],
+  "/news/featured-in-ktirio-magazine-jan2026": [
+    ["ktirio-jan-2026", "/images/cornerstone-article-site-reading.webp", 1536, 1024],
+    ["BYRON-COLLEGE-ktirio-_1", "/images/cornerstone-article-site-reading.webp", 1536, 1024],
+    ["BYRON-COLLEGE-ktirio-_2", "/images/cornerstone-article-construction-exterior.webp", 1536, 1024],
+    ["BYRON-COLLEGE-ktirio-_3", "/images/cornerstone-article-construction-interior-shell.webp", 1536, 1024],
+    ["BYRON-COLLEGE-ktirio-_4", "/images/cornerstone-article-facade-detail.webp", 1536, 1024],
+    ["EK-APRIL-26_1", "/images/cornerstone-article-workplace-fitout.webp", 1536, 1024],
+    ["ek-july-2024-1", "/images/cornerstone-article-material-decisions.webp", 1536, 1024],
+    ["ek-july-202-248-1", "/images/cornerstone-perspective-coordination.webp", 1536, 1024],
+  ],
+  "/news/featured-in-ek-290": [
+    ["ek-july-2024-1", "/images/cornerstone-article-interior-standards.webp", 864, 1821],
+    ["ek-july-2024-2", "/images/cornerstone-article-material-decisions.webp", 1536, 1024],
+    ["EK-APRIL-26_1", "/images/cornerstone-article-workplace-fitout.webp", 1536, 1024],
+    ["ktirio-jan-2026", "/images/cornerstone-article-site-reading.webp", 1536, 1024],
+    ["ek-july-202-248-1", "/images/cornerstone-perspective-coordination.webp", 1536, 1024],
+  ],
+};
 
 const PERSPECTIVE_CONTENT_REPLACEMENTS: Array<[string, string]> = [
   ["The stories behind our projects. From bold visions to thoughtful details, these stories reflect our passion for creating spaces that matter.", "Practical notes from Cornerstone Developments on design, construction, budgets, materials, site coordination, and the decisions that make premium projects easier to deliver."],
@@ -255,13 +290,13 @@ const PERSPECTIVE_CONTENT_REPLACEMENTS: Array<[string, string]> = [
 ];
 
 const ABOUT_IMAGE_REPLACEMENTS: Array<[string, string, number, number]> = [
-  ["home-xrysi-tomi-3", "/images/cornerstone-about-values.png", 1023, 1537],
-  ["home-xrysi-tomi-9", "/images/cornerstone-about-ethos.png", 1024, 1536],
-  ["lummi-Focused-Collaboration", "/images/cornerstone-about-collaboration.png", 1693, 929],
-  ["f-1", "/images/cornerstone-about-leadership.png", 1024, 1536],
-  ["c", "/images/cornerstone-about-coordination.png", 1254, 1254],
-  ["a", "/images/cornerstone-about-craft.png", 1254, 1254],
-  ["b", "/images/cornerstone-about-handover.png", 1254, 1254],
+  ["home-xrysi-tomi-3", "/images/cornerstone-about-values.webp", 1023, 1537],
+  ["home-xrysi-tomi-9", "/images/cornerstone-about-ethos.webp", 1024, 1536],
+  ["lummi-Focused-Collaboration", "/images/cornerstone-about-collaboration.webp", 1693, 929],
+  ["f-1", "/images/cornerstone-about-leadership.webp", 1024, 1536],
+  ["c", "/images/cornerstone-about-coordination.webp", 1254, 1254],
+  ["a", "/images/cornerstone-about-craft.webp", 1254, 1254],
+  ["b", "/images/cornerstone-about-handover.webp", 1254, 1254],
 ];
 
 const ABOUT_CONTENT_REPLACEMENTS: Array<[string, string]> = [
@@ -525,7 +560,7 @@ function isProcessFamily(family: string, asset: ProjectAsset): boolean {
 }
 
 function getInteriorPath(asset: ProjectAsset): string {
-  return asset.imagePath.replace(/\.png$/, "-interior.png");
+  return asset.imagePath.replace(/\.webp$/, "-interior.webp");
 }
 
 function getDesignVariants(asset: ProjectAsset): string[] {
@@ -597,13 +632,13 @@ function rewriteProjectPage(html: string, pathname: string): string {
   }
 
   if (isProjectIndex) {
-    nextHtml = nextHtml.replaceAll("/images/cornerstone-generated-development.png", PROJECT_ASSETS.academy.imagePath);
+    nextHtml = nextHtml.replaceAll("/images/cornerstone-generated-development.webp", PROJECT_ASSETS.academy.imagePath);
   }
 
   return nextHtml
     .replace(
-      /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-project-[^"]*\.png[^"]*)">/g,
-      '<source type="image/png" srcset="$1">',
+      /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-project-[^"]*\.webp[^" ]*)">/g,
+      '<source type="image/webp" srcset="$1">',
     )
     .replace(/alt="[^"]*Cornerstone Developments[^"]*"/g, `alt="${BRAND_NAME} project image"`);
 }
@@ -629,10 +664,32 @@ function rewritePerspectivesPage(html: string, pathname: string): string {
       "",
     )
     .replace(
-      /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-perspective-[^"]*\.png[^"]*)">/g,
-      '<source type="image/png" srcset="$1">',
+      /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-perspective-[^"]*\.webp[^" ]*)">/g,
+      '<source type="image/webp" srcset="$1">',
     )
     .replace(/alt="[^"]*Cornerstone Developments[^"]*"/g, `alt="${BRAND_NAME} perspective image"`);
+}
+
+function rewriteArticleDetailImages(html: string, pathname: string): string {
+  const normalizedPathname = pathname.replace(/\/+$/, "");
+  const replacements = ARTICLE_DETAIL_IMAGE_REPLACEMENTS[normalizedPathname];
+
+  if (!replacements) {
+    return html;
+  }
+
+  let nextHtml = html;
+
+  for (const [family, imagePath, width, height] of replacements) {
+    nextHtml = rewriteImageFamily(nextHtml, family, imagePath, width, height);
+  }
+
+  return nextHtml
+    .replace(
+      /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-article-[^"]*\.webp[^" ]*)">/g,
+      '<source type="image/webp" srcset="$1">',
+    )
+    .replace(/alt="[^"]*Cornerstone Developments[^"]*"/g, `alt="${BRAND_NAME} article image"`);
 }
 
 function rewriteHeroImage(html: string): string {
@@ -661,10 +718,10 @@ function rewriteHeroImage(html: string): string {
     )
     .replaceAll("\"width\":4000,\"height\":2200", "\"width\":1602,\"height\":981")
     .replaceAll("width=\"4000\" height=\"2200\"", "width=\"1602\" height=\"981\"")
-    .replace(/https?:\/\/[^"'\s]+\/\/images\/cornerstone-generated-hero\.png/g, heroImage)
+    .replace(/https?:\/\/[^"'\s]+\/\/images\/cornerstone-generated-hero\.webp/g, heroImage)
     .replace(
-      /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-generated-hero\.png[^"]*)">/g,
-      '<source type="image/png" srcset="$1">',
+      /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-generated-hero\.webp[^" ]*)">/g,
+      '<source type="image/webp" srcset="$1">',
     );
 }
 
@@ -676,8 +733,8 @@ function rewriteProjectImages(html: string): string {
   }
 
   return nextHtml.replace(
-    /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-[^"]*\.png[^"]*)">/g,
-    '<source type="image/png" srcset="$1">',
+    /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-[^"]*\.webp[^" ]*)">/g,
+    '<source type="image/webp" srcset="$1">',
   );
 }
 
@@ -694,8 +751,8 @@ function rewriteAboutPage(html: string): string {
 
   return nextHtml
     .replace(
-      /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-about-[^"]*\.png[^"]*)">/g,
-      '<source type="image/png" srcset="$1">',
+      /<source type="image\/webp" srcset="([^"]*\/images\/cornerstone-about-[^"]*\.webp[^" ]*)">/g,
+      '<source type="image/webp" srcset="$1">',
     )
     .replaceAll("About Cornerstone - Cornerstone Developments", "About Cornerstone - Cornerstone Developments")
     .replaceAll("25+ years of building with balance", "Experience-led design &amp; build");
@@ -705,7 +762,7 @@ function rewriteContactPage(html: string): string {
   const officeMapUrl =
     "https://www.google.com/maps/search/?api=1&query=30%20Hudson%20Yards%2C%20New%20York%2C%20NY%2010001";
   const officeAddressMarkup = `<a href="${officeMapUrl}" target="_blank" rel="nofollow noopener noreferrer">30 Hudson Yards</a><br /> New York, NY 10001`;
-  const contactImageMarkup = `<article class="pb-80 cornerstone-contact-image-wrap" aria-hidden="true"><img class="w-100 db cornerstone-contact-image" src="/images/cornerstone-contact-studio.png" alt="" width="1054" height="1492" decoding="async" loading="lazy" /></article>`;
+  const contactImageMarkup = `<article class="pb-80 cornerstone-contact-image-wrap" aria-hidden="true"><img class="w-100 db cornerstone-contact-image" src="/images/cornerstone-contact-studio.webp" alt="" width="1054" height="1492" decoding="async" loading="lazy" /></article>`;
 
   return html
     .replaceAll("Contact - Cornerstone Developments", "Contact - Cornerstone Developments")
@@ -1066,6 +1123,7 @@ function rewriteHtml(html: string, request: NextRequest): string {
 
   nextHtml = rewriteHeroImage(nextHtml);
   nextHtml = rewritePerspectivesPage(nextHtml, request.nextUrl.pathname);
+  nextHtml = rewriteArticleDetailImages(nextHtml, request.nextUrl.pathname);
   nextHtml = rewriteProjectImages(nextHtml);
   nextHtml = rewriteBranding(nextHtml);
   nextHtml = rewriteSocialLinks(nextHtml);
